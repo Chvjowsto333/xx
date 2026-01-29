@@ -1,0 +1,7 @@
+{
+  "name": "LifeStream Timeline Tracker",
+  "description": "An AI-powered personal life event tracker that uses natural language processing to organize, categorize, and analyze your life journey through visual timelines and interactive statistics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
